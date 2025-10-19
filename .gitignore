@@ -1,0 +1,102 @@
+# =========================
+#  Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*$py.class
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+*.manifest
+*.spec
+
+# =========================
+#  Virtual Environment
+# =========================
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+.env.bak/
+Pipfile
+Pipfile.lock
+
+# =========================
+#  Environment / Config
+# =========================
+*.env.local
+*.env.*
+!.env.example
+
+# =========================
+# 🐳 Docker
+# =========================
+docker-compose.override.yml
+docker-compose.dev.yml
+**/docker/*.log
+**/docker/tmp/
+**/docker/cache/
+*.pid
+*.sock
+
+# =========================
+#  IDEs e Editores
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.bak
+*.tmp
+*.log
+*.DS_Store
+
+# =========================
+#  Dependências e Libs
+# =========================
+__pypackages__/
+site/
+local/
+.cache/
+.pytest_cache/
+.tox/
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+
+# =========================
+#  Testes e Artefatos
+# =========================
+tests/__pycache__/
+*.coverage
+pytestdebug.log
+
+# =========================
+#  Contêiner / Deploy
+# =========================
+*.tar
+*.zip
+*.bak
+*.old
+*.orig
+*.rej
+
+# =========================
+# 💬 Logs e Temporários
+# =========================
+*.log
+logs/
+*.tmp
+tmp/

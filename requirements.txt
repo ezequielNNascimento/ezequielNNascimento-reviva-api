@@ -1,0 +1,37 @@
+# --- Framework principal ---
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+
+# --- Banco de dados e ORM ---
+SQLAlchemy==2.0.35
+psycopg2-binary==2.9.9        # driver PostgreSQL
+alembic==1.13.2                # migrations
+
+# --- Validação e tipos ---
+pydantic==2.9.2
+pydantic-settings==2.4.0       # carregar variáveis .env
+
+# --- Segurança e autenticação ---
+python-jose==3.3.0             # JWT
+passlib[bcrypt]==1.7.4
+bcrypt==4.2.0
+
+# --- Utilitários ---
+python-dotenv==1.0.1           # para .env
+email-validator==2.2.0         # validação de e-mails
+python-dateutil==2.9.0.post0   # manipulação de datas
+tzdata==2024.1
+
+# --- Testes e qualidade ---
+pytest==8.3.2
+httpx==0.27.0
+pytest-asyncio==0.23.7
+
+# --- Logs e monitoramento ---
+loguru==0.7.2
+
+# --- Tipagem opcional ---
+types-python-dateutil==2.9.0.20240906
+types-passlib==1.7.7.13
+
+python-multipart==0.0.20
